@@ -1,0 +1,11 @@
+{
+  "id": "varunkumar0011/square-packing-agentlab",
+  "title": "Square Packing AgentLab",
+  "code_file": "squares-in-squares.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": ["squares-in-squares"]
+}
